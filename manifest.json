@@ -1,20 +1,20 @@
 {
-    "version":  "1.0.3",
-    "pck_url":  "https://raw.githubusercontent.com/landdkmc/the-box-ro-updates/main/patches/patch_1.0.3.pck",
-    "pck_size":  6665124,
-    "pck_sha256":  "046359cd29b208fb6d51037a2657a48e20043110c4cd0a5f7c1a9e301abbb79f",
+    "version":  "1.0.4",
+    "pck_url":  "https://raw.githubusercontent.com/landdkmc/the-box-ro-updates/main/patches/patch_1.0.4.pck",
+    "pck_size":  6726928,
+    "pck_sha256":  "d17f2a71a95b2d6d686306be44f1cc72500b228ba321e6a09149b7bc6070c3f3",
     "apk_url":  "",
     "pc_url":  "",
-    "motd":  "อัปเดตแพตช์ v1.0.3: Update patch v1.0.3",
+    "motd":  "อัปเดตแพตช์ v1.0.4: แก้ไขบั๊กเปิดโหมด Frenzy x2 แล้วกดกลับเมืองเด้งออก และปรับปรุงความเสถียรในเมืองออนไลน์",
     "notes":  [
                   {
-                      "version":  "1.0.3",
+                      "version":  "1.0.4",
                       "date":  "2026-12-13",
                       "items":  [
                                     {
                                         "t":  "fix",
-                                        "th":  "Update patch v1.0.3",
-                                        "en":  "Update patch v1.0.3"
+                                        "th":  "แก้ไขบั๊กเปิดโหมด Frenzy x2 แล้วกดกลับเมืองเด้งออก และปรับปรุงความเสถียรในเมืองออนไลน์",
+                                        "en":  "แก้ไขบั๊กเปิดโหมด Frenzy x2 แล้วกดกลับเมืองเด้งออก และปรับปรุงความเสถียรในเมืองออนไลน์"
                                     }
                                 ]
                   }
