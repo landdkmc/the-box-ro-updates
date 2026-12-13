@@ -1,20 +1,20 @@
 {
-    "version":  "1.0.1",
-    "pck_url":  "https://raw.githubusercontent.com/landdkmc/the-box-ro-updates/main/patches/patch_1.0.1.pck",
-    "pck_size":  6665028,
-    "pck_sha256":  "2511e0c0e522bf76735b8d945eef6d063429f404f5478aedaa04ce1f27ac9fce",
+    "version":  "1.0.2",
+    "pck_url":  "https://raw.githubusercontent.com/landdkmc/the-box-ro-updates/main/patches/patch_1.0.2.pck",
+    "pck_size":  6665124,
+    "pck_sha256":  "046359cd29b208fb6d51037a2657a48e20043110c4cd0a5f7c1a9e301abbb79f",
     "apk_url":  "",
     "pc_url":  "",
-    "motd":  "อัปเดตแพตช์ v1.0.1: Update patch v1.0.1",
+    "motd":  "อัปเดตแพตช์ v1.0.2: แก้ไขหน้าตัวจัดการบิลด์บนมือถือให้พอดีจอ ไม่ตกขอบล่าง และเพิ่มปุ่มย้อนกลับด้านบน",
     "notes":  [
                   {
-                      "version":  "1.0.1",
+                      "version":  "1.0.2",
                       "date":  "2026-12-13",
                       "items":  [
                                     {
                                         "t":  "fix",
-                                        "th":  "Update patch v1.0.1",
-                                        "en":  "Update patch v1.0.1"
+                                        "th":  "แก้ไขหน้าตัวจัดการบิลด์บนมือถือให้พอดีจอ ไม่ตกขอบล่าง และเพิ่มปุ่มย้อนกลับด้านบน",
+                                        "en":  "แก้ไขหน้าตัวจัดการบิลด์บนมือถือให้พอดีจอ ไม่ตกขอบล่าง และเพิ่มปุ่มย้อนกลับด้านบน"
                                     }
                                 ]
                   }
