@@ -1,14 +1,14 @@
 {
-    "version":  "1.0.9",
-    "pck_url":  "https://raw.githubusercontent.com/landdkmc/the-box-ro-updates/main/patches/patch_1.0.9.pck",
-    "pck_size":  6761872,
-    "pck_sha256":  "18e1c186489f34680b1b88aa90a416aacb4c375244501a7221e3ca8a6f634c0a",
+    "version":  "1.0.10",
+    "pck_url":  "https://raw.githubusercontent.com/landdkmc/the-box-ro-updates/main/patches/patch_1.0.10.pck",
+    "pck_size":  6761392,
+    "pck_sha256":  "0c253fa70d99805643c6b10297838cc1c3f91a699fd6e84869ba7a77b3fad38f",
     "apk_url":  "",
     "pc_url":  "",
-    "motd":  "อัปเดตแพตช์ v1.0.9: เพิ่มระบบ GM เต็มรูปแบบ (เสกไอเทม, ประกาศเซิร์ฟ, คูณดรอป, Gift Code, แบนผู้เล่น) และช่องกรอกโค้ดรับรางวัล",
+    "motd":  "อัปเดตแพตช์ v1.0.10: เพิ่มระบบ GM เต็มรูปแบบ (เสกไอเทม, ประกาศเซิร์ฟ, คูณดรอป, Gift Code, แบนผู้เล่น) และช่องกรอกโค้ดรับรางวัล",
     "notes":  [
                   {
-                      "version":  "1.0.9",
+                      "version":  "1.0.10",
                       "date":  "2026-12-14",
                       "items":  [
                                     {
